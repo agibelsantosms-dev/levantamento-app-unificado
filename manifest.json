@@ -1,0 +1,24 @@
+{
+  "name": "Levantamento - Agibel Santos",
+  "short_name": "Levantamento",
+  "description": "Controle de pagamentos de serviços de topografia",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#17171A",
+  "theme_color": "#F2891D",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icons/icon-1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-884x1024.png",
+      "sizes": "884x1024",
+      "type": "image/png",      
+      "purpose": "any"
+    }
+  ]
+}
